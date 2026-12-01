@@ -4,7 +4,7 @@ const PORTRAIT_BY_SLUG: Record<string, string> = {
   "ning-zhang": "/people/ning-zhang-portrait-v2.webp",
   "charles-cheng": "/people/charles-cheng-portrait-v2.webp",
   "wesley-johnson": "/people/wesley-johnson-portrait-v2.webp",
-  "alan-engle": "/people/alan-engle-portrait-v2.webp",
+  "alan-engle": "/people/alan-engle-portrait-v3.webp",
   "edwin-wheeler": "/people/edwin-wheeler-portrait-v2.webp",
   "benjamin-solter": "/people/benjamin-solter-portrait-v2.webp",
   "conrad-everhard": "/people/conrad-everhard-portrait-v2.webp",
@@ -22,7 +22,8 @@ const PORTRAIT_BY_SLUG: Record<string, string> = {
   "ziqi-yu": "/people/ziqi-yu-portrait-v2.webp",
   "yiyang-huang-daciuk": "/people/yiyang-huang-daciuk-portrait-v2.webp",
   "feng-yang": "/people/feng-yang-portrait-v2.webp",
-  "funmi-owolabi": "/people/funmi-portrait-v2.webp",
+  "yan-gao": "/people/yan-gao-portrait-v2.webp",
+  "navin-bora": "/people/navin-bora-portrait-v2.webp",
 };
 
 // Ported from the firm-published roster and profile pages on cbcounselor.com.
@@ -689,6 +690,36 @@ export const attorneysByLocale = {
       }
     },
     {
+      "name": "Yan Gao",
+      "slug": "yan-gao",
+      "title": "Of Counsel",
+      "role": "of-counsel",
+      "barAdmissions": "Texas, New York; U.S. District Court, Southern District of Texas; PRC Legal Professional Qualification (non-practicing)",
+      "education": [
+        "LL.M., Business and Finance Law, The George Washington University Law School",
+        "Juris Master, Tsinghua University Law School"
+      ],
+      "practiceFocus": [
+        "Cross-Border Investment and Acquisitions",
+        "Corporate Governance and Compliance",
+        "Outside General Counsel",
+        "Business Immigration",
+        "Commercial Real Estate and Title"
+      ],
+      "bio": [
+        "Yan Gao is a cross-border business attorney who helps foreign entrepreneurs, investors and companies enter and grow in the U.S. market. She advises on foreign direct investment, acquisitions, corporate compliance, business immigration and commercial real estate.",
+        "Before practicing in the United States, Yan spent nearly a decade on M&A, private equity and public company transactions at international law firms in Beijing. She is also the founder of A2Z Law Firm PLLC and A2Z Title Company. Her goal is to be a long-term legal partner who keeps clients' growth fully compliant with U.S. law.",
+        "Languages: English and Mandarin Chinese."
+      ],
+      "representativeMatters": [],
+      "email": null,
+      "photo": {
+        "src": "/people/yan-gao-portrait-v2.webp",
+        "width": 1152,
+        "height": 1430
+      }
+    },
+    {
       "name": "Feng Yang",
       "slug": "feng-yang",
       "title": "Associate",
@@ -722,36 +753,53 @@ export const attorneysByLocale = {
       }
     },
     {
-      "name": "Olufunmilayo Owolabi",
-      "slug": "funmi-owolabi",
-      "title": "Of Counsel",
-      "role": "of-counsel",
-      "barAdmissions": "District of Columbia, USA",
+      "name": "Navin Bora",
+      "slug": "navin-bora",
+      "title": "Associate",
+      "role": "associate",
+      "barAdmissions": "California, Illinois, Minnesota, District of Columbia; U.S. Patent and Trademark Office",
       "education": [
-        "LL.M., University of Baltimore",
-        "LL.B., University of Reading"
+        "J.D., Certificate in Intellectual Property Law, Chicago-Kent College of Law",
+        "M.S., Medical Sciences (Physiology and Pharmacology), University of Florida",
+        "B.S.E., Chemical Engineering, cum laude, University of Michigan"
       ],
       "practiceFocus": [
-        "Data Privacy",
-        "Cybersecurity",
-        "Artificial Intelligence"
+        "Patent Litigation",
+        "Intellectual Property",
+        "Commercial Litigation"
       ],
       "bio": [
-        "Olufunmilayo Owolabi's primary practice areas include Data Privacy, Cybersecurity Law, and Artificial Intelligence (AI). In these fields, Olufunmilayo brings extensive advisory experience, having counseled AI start-ups, multinational corporations, and technology companies on complex global data governance and regulatory compliance matters. Her client work spans a broad range of industries, including real estate technology, telecommunications, pharmaceuticals, retail, artificial intelligence, gaming, and federal government agencies. Olufunmilayo provides comprehensive legal services across the full lifecycle of privacy and cybersecurity compliance, including privacy impact assessments, data protection impact assessments, incident response planning, and breach notification obligations. She advises clients on compliance with major global privacy frameworks — including GDPR, CCPA/CPRA, HIPAA, and PIPEDA — and provides counsel to organizations on cross-border data transfer mechanisms such as Standard Contractual Clauses and transfer impact assessments. In parallel, she supports the development of enterprise-wide governance structures, privacy-by-design frameworks, and risk-based compliance programs tailored to each organization's regulatory environment. Olufunmilayo has several privacy and security certifications, including the CISSP, AIGP, CIPP/US, CIPP/E, CIPM, CDPSE, CIPT."
+        "Navin Bora is a registered patent attorney whose practice focuses on patent and intellectual property litigation and complex commercial litigation. He represents U.S. and Chinese clients in federal, state, and bankruptcy courts across California, Illinois, Delaware, and Washington, and takes cases from pleadings through claim construction, discovery, expert work, dispositive motions, and trial.",
+        "Navin grew up in Michigan and earned a B.S.E. in Chemical Engineering, cum laude, from the University of Michigan, followed by his J.D., with a Certificate in Intellectual Property Law, from Chicago-Kent College of Law. He relocated to Southern California about a decade ago and later earned an M.S. in Medical Sciences (Physiology and Pharmacology) from the University of Florida.",
+        "Navin began his career in patent prosecution, drafting and prosecuting more than 100 patent applications across pharmaceutical formulations, biologics, drug-device combinations, batteries, biosensors, and semiconductors; he is the sole inventor on two U.S. patents. He then moved in-house at Amphastar Pharmaceuticals, where he coordinated with an AmLaw 200 firm on an inter partes review of an intranasal epinephrine patent, analyzed ANDA/Hatch-Waxman and BPCIA disputes, and led IP due diligence on the $1.08 billion acquisition of BAQSIMI from Eli Lilly. He later served as patent counsel to a solid-state battery company, building its portfolio through invention harvesting and whitespace claiming. That technical foundation informs his work on both sides of a patent case, from claim construction and invalidity to damages.",
+        "Prior to joining CBC Law, Navin practiced at another prominent China-U.S. cross-border boutique IP and commercial litigation law firm, where he represented Chinese manufacturers, e-commerce sellers, and investors, and their U.S. counterparties, in patent, commercial, real estate, and products liability matters. Before that, he practiced at a California business and employment litigation firm, taking the lead on motions and discovery in employer-side FEHA and CFRA defense, wage-and-hour class and PAGA actions, trade secret, contract and fraud, and insurance bad faith litigation.",
+        "Navin is licensed in California, Illinois, Minnesota, and the District of Columbia, is admitted to the U.S. District Court for the Northern District of Illinois, and is registered to practice before the U.S. Patent and Trademark Office."
       ],
       "representativeMatters": [
-        "Advised Alexion Pharmaceuticals in the development of a pharmaceutical-grade privacy compliance program, encompassing the drafting of informed consent documentation, patient data governance protocols, and regulatory compliance advisory under HIPAA and the Washington My Health MY Data Act",
-        "Advised Digital Realty in the conduct of comprehensive vendor due diligence and the negotiation of data protection provisions in customer-facing agreements across multiple jurisdictions",
-        "Advised Walmart in the design and operationalization of a comprehensive cookie compliance program, including the implementation of consent management frameworks and alignment with applicable U.S. state privacy regulations",
-        "Advised Electronic Arts in the development and maintenance of its Records of Processing Activities (RoPA), the execution of enterprise-wide data mapping exercises, and the drafting of internal privacy policies and governance documentation",
-        "Supported the U.S. Department of Veterans Affairs in the conduct of Privacy Impact Assessments and the development of privacy governance documentation for federal information systems ",
-        "Supported the U.S. Department of Agriculture in legal research and regulatory compliance support concerning federal privacy statutes, data retention obligations, and information disclosure requirements"
+        "Argued claim construction at an in-person Markman hearing in the Northern District of Illinois on a seven-term record raising § 112(f) means-plus-function and indefiniteness issues for a Chinese manufacturer accused of infringing a utility patent, and developed the client's noninfringement and invalidity defenses.",
+        "Prepared the trial strategy, pretrial motion practice, and damages defense, including § 287 marking, patent exhaustion, and apportionment, for a manufacturer in a utility patent case set for jury trial in the Central District of California.",
+        "Defended a Chinese manufacturer in a design patent infringement action in the Central District of California through pretrial and trial preparation.",
+        "Coordinated an ex parte reexamination challenge to a patent asserted against a client in parallel district court litigation.",
+        "Represented Chinese e-commerce sellers in declaratory judgment actions and related-case strategy responding to Amazon patent-complaint (APEX) neutral evaluations, including personal jurisdiction and venue briefing in the Northern District of Illinois.",
+        "Represented multiple Hong Kong and Chinese plaintiffs in coordinated actions in the Northern District of Illinois and Western District of Washington against bulk-seller entities and the Amazon platform.",
+        "Represented a Chinese intellectual property holding company in patent and related IP disputes in federal court, including discovery and pretrial motion practice following a temporary restraining order proceeding.",
+        "Represented a trademark registrant in a Trademark Trial and Appeal Board opposition on likelihood of confusion, including survey and expert strategy.",
+        "Represented a Cayman Islands investor in the Northern District of California against a California technology company and its Indian affiliate in a cross-border investment and share redemption dispute.",
+        "Represented a Chinese manufacturer in the Delaware Superior Court's Complex Commercial Litigation Division in a breach of contract and UCC price action for unpaid invoices, where the buyer asserted product defects as a pretext for nonpayment.",
+        "Represented a technology buyer in Santa Clara County Superior Court in a dispute over the non-delivery of semiconductor manufacturing equipment.",
+        "Opposed a Chapter 7 trustee's motion for summary judgment in a preference-avoidance adversary proceeding on behalf of a foreign corporate defendant in the U.S. Bankruptcy Court for the Central District of California.",
+        "Represented investors in a federal securities action in the Western District of Washington arising from the collapse and Chapter 11 bankruptcy of a real estate investment platform.",
+        "Prosecuted a series of Uniform Voidable Transactions Act actions in California state court to unwind a judgment debtor's real property transfers, including title-chain analysis across dozens of recorded instruments.",
+        "Defended a landlord in tenant habitability litigation in Los Angeles Superior Court, and represented parties in quiet title and partition and homeowners association governance disputes.",
+        "Defended consumer-product and battery manufacturers in fire-origin subrogation actions brought by major insurers in California and Nevada, with causation defenses built on forensic engineering experts, joint evidence examinations, and contention discovery.",
+        "Defended employers in FEHA and CFRA actions, wage-and-hour class and PAGA litigation, and trade secret and insurance bad faith disputes in California state and federal courts.",
+        "While in-house, coordinated an inter partes review of an intranasal epinephrine patent and led IP due diligence on a $1.08 billion pharmaceutical product acquisition."
       ],
-      "email": "Funmi@cbcounselor.com",
+      "email": "nbora@cbcounselor.com",
       "photo": {
-        "src": "/people/Funmi.jpg",
-        "width": 506,
-        "height": 338
+        "src": "/people/navin-bora-portrait-v2.webp",
+        "width": 1152,
+        "height": 1430
       }
     }
   ],
@@ -1416,6 +1464,35 @@ export const attorneysByLocale = {
       }
     },
     {
+      "name": "高岩",
+      "slug": "yan-gao",
+      "title": "资深顾问",
+      "role": "of-counsel",
+      "barAdmissions": "美国得克萨斯州、纽约州；美国得克萨斯州南区联邦地区法院；中国法律职业资格（目前未在中国执业）",
+      "education": [
+        "乔治·华盛顿大学法学院，商业与金融法法学硕士（LL.M.）",
+        "清华大学法学院，法律硕士（Juris Master）"
+      ],
+      "practiceFocus": [
+        "跨境投资与并购",
+        "公司治理与合规",
+        "外部常年法律顾问",
+        "商务移民",
+        "商业房地产与产权事务"
+      ],
+      "bio": [
+        "高岩（Yan Gao）律师专注于跨境商业法律事务，协助外国企业家、投资者及企业进入美国市场并拓展业务。她的执业领域涵盖外国直接投资、企业收购、公司合规、商务移民及商业房地产。在美国执业前，高岩律师曾在北京的国际律师事务所从事近十年的并购、私募股权投资及上市公司交易法律业务。她也是 A2Z Law Firm PLLC 和 A2Z Title Company 的创始人。她致力于成为客户的长期法律合作伙伴，帮助客户在遵守美国法律的前提下持续拓展业务。",
+        "工作语言：英语、普通话。"
+      ],
+      "representativeMatters": [],
+      "email": null,
+      "photo": {
+        "src": "/people/yan-gao-portrait-v2.webp",
+        "width": 1152,
+        "height": 1430
+      }
+    },
+    {
       "name": "杨凤",
       "slug": "feng-yang",
       "title": "律师",
@@ -1449,38 +1526,53 @@ export const attorneysByLocale = {
       }
     },
     {
-      "name": "Olufunmilayo Owolabi",
-      "slug": "funmi-owolabi",
-      "title": "资深顾问",
-      "role": "of-counsel",
-      "barAdmissions": "哥伦比亚特区",
+      "name": "Navin Bora",
+      "slug": "navin-bora",
+      "title": "律师",
+      "role": "associate",
+      "barAdmissions": "加州、伊利诺伊州、明尼苏达州、哥伦比亚特区；美国专利商标局注册专利律师",
       "education": [
-        "巴尔的摩大学法学院法学硕士",
-        "英国雷丁大学法学荣誉学士"
+        "芝加哥肯特法学院法律博士（J.D.），知识产权法证书",
+        "佛罗里达大学医学科学（生理学与药理学）理学硕士",
+        "密歇根大学化学工程学士（荣誉毕业）"
       ],
       "practiceFocus": [
-        "数据隐私",
-        "网络安全",
-        "人工智能"
+        "专利诉讼",
+        "知识产权",
+        "商事诉讼"
       ],
       "bio": [
-        "Olufunmilayo Owolabi 的主要执业领域包括数据隐私、网络安全法以及人工智能（AI）。在这些领域中，Olufunmilayo 拥有丰富的法律咨询经验，曾为 AI 初创公司、跨国企业及科技公司就复杂的全球数据治理和监管合规事务提供法律建议。她的客户涵盖多个行业，包括房地产科技、电信、制药、零售、人工智能、游戏以及联邦政府机构。",
-        "Olufunmilayo 为客户提供覆盖隐私与网络安全合规全生命周期的综合法律服务，包括隐私影响评估（Privacy Impact Assessments）、数据保护影响评估（Data Protection Impact Assessments）、事件响应规划以及数据泄露通知义务等。她协助客户遵守主要国际隐私法律框架，包括 GDPR、CCPA/CPRA、HIPAA 和 PIPEDA，并就标准合同条款（Standard Contractual Clauses）及传输影响评估（Transfer Impact Assessments）等跨境数据传输机制向企业提供法律意见。",
-        "与此同时，她还协助企业建立覆盖全公司的治理架构、隐私保护设计（Privacy by Design）框架，以及根据企业监管环境量身定制的风险导向型合规项目。Olufunmilayo 拥有多项隐私与信息安全认证，包括 CISSP、AIGP、CIPP/US、CIPP/E、CIPM、CDPSE 和 CIPT。"
+        "Navin Bora 是美国专利商标局注册专利律师，执业重点为专利及知识产权诉讼和复杂商事诉讼。他在加州、伊利诺伊州、特拉华州和华盛顿州的联邦法院、州法院及破产法院代理美国和中国客户，全程处理案件，包括起诉与答辩、权利要求解释、证据开示、专家工作、处分性动议直至庭审。",
+        "Navin 在密歇根州长大，以优异成绩获得密歇根大学化学工程学士学位，随后获得芝加哥肯特法学院法律博士学位及知识产权法证书。约十年前他移居南加州，之后又获得佛罗里达大学医学科学（生理学与药理学）硕士学位。",
+        "Navin 的职业生涯始于专利申请代理，撰写并办理了 100 多件专利申请，涉及药物制剂、生物制品、药械组合产品、电池、生物传感器和半导体等领域，并是两项美国专利的唯一发明人。此后他加入 Amphastar Pharmaceuticals 担任公司内部法律顾问，与一家 AmLaw 200 律所协作处理一项鼻内肾上腺素专利的多方复审（IPR），分析 ANDA/Hatch-Waxman 及 BPCIA 纠纷，并主导了从礼来公司（Eli Lilly）收购 BAQSIMI 这一 10.8 亿美元交易的知识产权尽职调查。他后来担任一家固态电池公司的专利顾问，通过发明挖掘和空白领域布局构建其专利组合。这一技术背景使他在专利案件的原被告两方面都能发挥作用，涵盖权利要求解释、无效抗辩直至损害赔偿。",
+        "加入 CBC 之前，Navin 曾在另一家知名的中美跨境知识产权及商事诉讼精品律所执业，代理中国制造商、跨境电商卖家和投资者及其美国交易相对方处理专利、商事、房地产和产品责任案件。更早之前，他在加州一家商事及劳动诉讼律所执业，在雇主方 FEHA 和 CFRA 抗辩、工资工时集体诉讼和 PAGA 诉讼、商业秘密、合同与欺诈以及保险恶意理赔诉讼中主导动议和证据开示工作。",
+        "Navin 拥有加州、伊利诺伊州、明尼苏达州和哥伦比亚特区律师执业资格，获准在美国伊利诺伊州北区联邦地区法院出庭，并具有在美国专利商标局执业的资格。"
       ],
       "representativeMatters": [
-        "为 Alexion Pharmaceuticals 提供法律咨询，协助其建立符合制药行业标准的隐私合规体系，包括起草知情同意文件、患者数据治理协议，以及依据 HIPAA 和《Washington My Health My Data Act》提供监管合规建议",
-        "为 Digital Realty 提供法律支持，开展全面的供应商尽职调查，并就多个司法辖区客户协议中的数据保护条款进行谈判",
-        "为 Walmart 设计并实施全面的 Cookie 合规项目，包括建立同意管理框架，并确保符合美国各州适用的隐私法规要求",
-        "为 Electronic Arts 提供法律支持，协助其建立和维护数据处理活动记录（RoPA）、开展企业级数据映射工作，以及起草内部隐私政策和治理文件",
-        "为美国退伍军人事务部（U.S. Department of Veterans Affairs）提供支持，协助开展隐私影响评估，并为联邦信息系统制定隐私治理文件",
-        "为美国农业部（U.S. Department of Agriculture）提供法律研究及监管合规支持，涉及联邦隐私法规、数据保存义务以及信息披露要求等事务"
+        "在伊利诺伊州北区联邦地区法院的马克曼听证会上就七项权利要求术语出庭辩论，涉及第 112(f) 条功能性限定和不明确性问题，为被控侵犯实用新型专利的中国制造商代理，并制定不侵权及无效抗辩策略。",
+        "在加州中区联邦地区法院一宗即将进行陪审团审理的实用专利案件中，为制造商制定庭审策略、庭前动议及损害赔偿抗辩，包括第 287 条专利标识、专利权用尽及赔偿分摊问题。",
+        "在加州中区联邦地区法院一宗外观设计专利侵权诉讼中，为中国制造商进行庭前及庭审准备。",
+        "针对在平行地区法院诉讼中被主张的专利，协调提起单方再审挑战。",
+        "代理中国跨境电商卖家应对亚马逊专利投诉（APEX）中立评估，提起确认之诉并制定关联案件策略，包括在伊利诺伊州北区联邦地区法院就属人管辖和审判地问题撰写诉状。",
+        "代理多名香港及中国原告，在伊利诺伊州北区和华盛顿州西区联邦地区法院针对批量卖家实体及亚马逊平台提起协调诉讼。",
+        "代理一家中国知识产权控股公司处理联邦法院的专利及相关知识产权纠纷，包括临时限制令程序之后的证据开示和庭前动议。",
+        "在商标审判和上诉委员会（TTAB）的异议程序中代理商标注册人处理混淆可能性问题，包括调查问卷及专家策略。",
+        "在加州北区联邦地区法院代理一名开曼群岛投资者，起诉一家加州科技公司及其印度关联公司，涉及跨境投资及股份回购纠纷。",
+        "在特拉华州高等法院复杂商事诉讼庭代理一家中国制造商，就未付货款提起违约及《统一商法典》价款之诉，买方以产品缺陷为借口拒付。",
+        "在圣克拉拉县高等法院代理一名技术设备买方，处理半导体制造设备未交付纠纷。",
+        "在加州中区美国破产法院的优先清偿撤销对抗程序中，代表一家外国公司被告反对第 7 章破产受托人的简易判决动议。",
+        "在华盛顿州西区联邦地区法院代理投资者，处理因一家房地产投资平台倒闭及第 11 章破产引发的联邦证券诉讼。",
+        "在加州州法院提起一系列《统一可撤销交易法》诉讼，撤销判决债务人的不动产转让，包括对数十份登记文书进行产权链分析。",
+        "在洛杉矶县高等法院为房东进行租户居住适宜性诉讼抗辩，并代理当事人处理确权、分割及业主协会治理纠纷。",
+        "在加州和内华达州为消费品及电池制造商应对大型保险公司提起的火灾起因代位求偿诉讼，依托法证工程专家、联合证据检验及争点证据开示构建因果关系抗辩。",
+        "在加州州法院和联邦法院为雇主进行 FEHA 和 CFRA 诉讼、工资工时集体诉讼及 PAGA 诉讼、商业秘密及保险恶意理赔纠纷抗辩。",
+        "任职公司内部期间，协调一项鼻内肾上腺素专利的多方复审，并主导一宗 10.8 亿美元药品收购的知识产权尽职调查。"
       ],
-      "email": "Funmi@cbcounselor.com",
+      "email": "nbora@cbcounselor.com",
       "photo": {
-        "src": "/people/Funmi.jpg",
-        "width": 506,
-        "height": 338
+        "src": "/people/navin-bora-portrait-v2.webp",
+        "width": 1152,
+        "height": 1430
       }
     }
   ]
